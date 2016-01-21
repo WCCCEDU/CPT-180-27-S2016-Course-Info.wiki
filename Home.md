@@ -5,7 +5,8 @@ Licenses/Accounts:
 - Software List:
 - IDE: CLion: [www.jetbrains.com/clion/download/](www.jetbrains.com/clion/download/)
 - Git: SourceTreeApp: [https://www.sourcetreeapp.com](https://www.sourcetreeapp.com)
-- Build: CMake: [https://cmake.org/download/](https://cmake.org/download/)(Select the Binary distribution for your platform) .exe for Windows and .dmg for OSX
+- Build: CMake: [https://cmake.org/download/](https://cmake.org/download/)
+  - (Select the Binary distribution for your platform) .exe for Windows and .dmg for OSX
 - Chat: Gitter: [https://gitter.im/WCCCEDU/CPT-180-27-S2016-Course-Info](https://gitter.im/WCCCEDU/CPT-180-27-S2016-Course-Info)
 
 ### Windows Special Instructions:
