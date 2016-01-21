@@ -8,7 +8,7 @@ Git: SourceTreeApp
 Chat: Gitter
 
 ### Windows Special Instructions:
-##### MinGW
+##### [MinGW](Special-Instructions-Windows)
 
 ### OSX Special Instructions:
 None (...Yet)
