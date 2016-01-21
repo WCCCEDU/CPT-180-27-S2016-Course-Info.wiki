@@ -2,7 +2,7 @@ Welcome to the CPT-180-27-S2016-Course-Info wiki!
 
 Licenses/Accounts:
 
-- Software List:
+### Software List:
 - IDE: CLion: [www.jetbrains.com/clion/download/](www.jetbrains.com/clion/download/)
 - Git: SourceTreeApp: [https://www.sourcetreeapp.com](https://www.sourcetreeapp.com)
 - Build: CMake: [https://cmake.org/download/](https://cmake.org/download/)
