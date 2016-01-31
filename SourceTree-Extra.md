@@ -10,4 +10,4 @@ Well there are lots of resources and I started by Googling "Please tell me who y
 
 - Settings > Edit Config File ... Then look for this section: "[user]" and remove any duplicates. (I had multiple entries of this section).
 - Try modifying the option for "Use global user settings" in Repository -> Repository Settings --> Advanced
-- Or this tutorial from Atlassian - (https://www.atlassian.com/git/tutorials/setting-up-a-repository/git-clone)[https://www.atlassian.com/git/tutorials/setting-up-a-repository/git-clone]
+- Or this tutorial from Atlassian - [https://www.atlassian.com/git/tutorials/setting-up-a-repository/git-clone](https://www.atlassian.com/git/tutorials/setting-up-a-repository/git-clone)
