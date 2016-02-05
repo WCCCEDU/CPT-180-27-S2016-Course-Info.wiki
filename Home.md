@@ -4,6 +4,7 @@ Licenses/Accounts:
 
 ### Software List:
 - IDE: CLion: [www.jetbrains.com/clion/download/](www.jetbrains.com/clion/download/)
+  - [In case of errors](CLion-Extra)
 - Git: SourceTreeApp: [https://www.sourcetreeapp.com](https://www.sourcetreeapp.com)
   - [In case of errors](SourceTree-Extra)
 - Build: CMake: [https://cmake.org/download/](https://cmake.org/download/)
