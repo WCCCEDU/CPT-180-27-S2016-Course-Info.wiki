@@ -1,7 +1,10 @@
 Welcome to the CPT-180-27-S2016-Course-Info wiki!
 
-Licenses/Accounts:
+## Resources
+### Style 
+[Our Specific Styles](CPP-Styles-Extra)
 
+##Licenses/Accounts:
 ### Software List:
 - IDE: CLion: [www.jetbrains.com/clion/download/](www.jetbrains.com/clion/download/)
   - [In case of errors](CLion-Extra)
